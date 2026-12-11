@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "note": "Each entry maps an ANATOMY_3D_DATA id to a real GLB mesh file. Files are NOT bundled: place them in assets/models/ (see README). Missing files are reported as unavailable; nothing is substituted.",
+  "sources": [
+    {"name":"Z-Anatomy","license":"CC BY-SA 4.0","url":"https://github.com/Z-Anatomy/Models-of-human-anatomy"},
+    {"name":"BodyParts3D","license":"CC BY 4.0 (older files: CC BY-SA 2.1 Japan)","url":"https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html"}
+  ],
+  "parts": [
+    {"id":"skull","file":"skull.glb","system":"skeletal","layer":"skeleton"},
+    {"id":"vertebral_column","file":"vertebral_column.glb","system":"skeletal","layer":"skeleton"},
+    {"id":"thoracic_cage","file":"thoracic_cage.glb","system":"skeletal","layer":"skeleton"},
+    {"id":"upper_limb","file":"upper_limb.glb","system":"skeletal","layer":"skeleton"},
+    {"id":"pelvis","file":"pelvis.glb","system":"skeletal","layer":"skeleton"},
+    {"id":"lower_limb","file":"lower_limb.glb","system":"skeletal","layer":"skeleton"},
+    {"id":"trachea_bronchi","file":"trachea_bronchi.glb","system":"respiratory","layer":"respiratory"},
+    {"id":"lungs","file":"lungs.glb","system":"respiratory","layer":"respiratory"},
+    {"id":"diaphragm","file":"diaphragm.glb","system":"respiratory","layer":"respiratory"},
+    {"id":"heart","file":"heart.glb","system":"cardiovascular","layer":"organs"},
+    {"id":"great_vessels","file":"great_vessels.glb","system":"cardiovascular","layer":"vessels"}
+  ]
+}
